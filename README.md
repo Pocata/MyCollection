@@ -40,14 +40,19 @@ github：https://github.com/Pocata/Tasty
 
 ### 介紹
 
-部屬網址：(施工中)
+部屬網址：https://project-upn08.vercel.app/inline.app/order
 
-[github](https://github.com/Pocata/tasty-order)(施工中)
+github：https://github.com/Pocata/tasty-order
 
 本網站用Next.js、mongodb、mongoose 仿製Tasty官方TAKE OUT外帶餐點頁面
 
-- 選擇外帶餐廳(施工中)
-- 選擇餐點(施工中)
+組成說明：
+
+- 外帶餐廳選擇
+- 選擇餐點及數量 由外帶餐廳選擇進入
+- 結算確認頁面 由點餐完成後的結算按鈕進入
+- [後臺登入頁面](https://project-upn08.vercel.app/inline.app/login)
+- [後臺查看訂單頁面](https://project-upn08.vercel.app/inline.app/user)
 
 ### 主要目的
 
